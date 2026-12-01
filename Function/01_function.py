@@ -584,10 +584,10 @@ a b
 # Unpacking using **
 # -------------------
 '''We can use ** to unpack a dictionary into keyword arguments.'''
-def student(name, age):    
-    print(name, age)
-dic = {"name": "Rajesh", "age": 22}
-student(**dic)
+# def student(name, age):    
+#     print(name, age)
+# dic = {"name": "Rajesh", "age": 22}
+# student(**dic)
 
 # Output: Rajesh 22
 '''Here, **dic passes dictionary keys as parameter names and their values as arguments.'''
